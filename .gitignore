@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.env*
+local/
+GantryMotion/*.html
+GantryMotion/*.svg
+src/bundle.js
+src/sb-preview-2512.cjs
+src/extract-*.py

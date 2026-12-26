@@ -1,0 +1,20 @@
+{
+  "name": "gantry-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.cjs",
+    "test": "node src/test.mjs && node src/controls-test.mjs && node src/gcode-test.mjs && node src/head-volume-test.mjs && node src/nozzle-test.mjs && node src/detached-test.mjs && node src/soft-strand-test.mjs && node src/strand-contact-test.mjs"
+  },
+  "dependencies": {
+    "clipper-lib": "6.4.2",
+    "three": "0.171.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "meshoptimizer": "0.24.0"
+  }
+}
